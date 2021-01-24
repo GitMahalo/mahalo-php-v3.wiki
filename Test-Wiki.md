@@ -2,7 +2,11 @@
 ## Test 2
 ### Test 3
 
-`Code`
+`class Simple{  
+    public static void main(String args[]){  
+     System.out.println("Hello Java");  
+    }  
+} `
 
 Test
 > Test
