@@ -2,15 +2,15 @@
 Partie donnant des exemples pour la création, modification ou consultation d'un contact.
 
 ### Recherche de contacts
-_getClient.php_ : exemple d'une recherche en fonction du codeClient
+_getClient.php_ : exemple d'une recherche en fonction du **codeClient**
 
 _getClientCreatedToday.php_  : exemple pour récupérer les clients créés aujourd'hui depuis minuit
 
-_rechercheClient.php_ : exemples de recherche de client en fonction d'un seul critère (email, téléphone, portable, ancienCode)
+_rechercheClient.php_ : exemples de recherche de client en fonction d'un seul critère (**email**, **téléphone**, **portable**, **ancienCode**)
 
 _rechercheClientCriteresMultiples.php_ : exemples de recherche de client en fonction de plusieurs critères
 
-_rechercheClientEnFonctionDuType.php_ : exemples de recherche en fonction du type de client (type 0 : client - 1 : tiers - 2 : payé par)
+_rechercheClientEnFonctionDuType.php_ : exemples de recherche en fonction du type de client **typeClient** (type 0 : client - 1 : tiers - 2 : payé par)
 
 
 ### Création d'un contact
@@ -30,7 +30,7 @@ _modificationClient.php_ : exemple de donnée d'un contact qu'on peut modifier
 
 
 ### Optin
-_creationOptinClient.php_ : exemple pour créer un optin sur un contact
+_creationOptinClient.php_ : exemple pour créer un optin **refOptin** sur un contact
 
 _getOptinClient.php_ : exemple pour récupérer la liste des optins d'un contact
 
