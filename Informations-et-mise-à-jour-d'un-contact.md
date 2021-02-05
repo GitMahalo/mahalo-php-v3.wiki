@@ -1,23 +1,36 @@
 ## Dossier 'client' 
 Partie donnant des exemples pour la création, modification ou consultation d'un contact.
+
 ### Recherche de contacts
 _getClient.php_ : exemple d'une recherche en fonction du codeClient
+
 _getClientCreatedToday.php_  : exemple pour récupérer les clients créés aujourd'hui depuis minuit
+
 _rechercheClient.php_ : exemples de recherche de client en fonction d'un seul critère (email, téléphone, portable, ancienCode)
-_rechercheClientCriteresMultiples.php_ : exemples de recherche de client en fonction de plusieurs critères 
+
+_rechercheClientCriteresMultiples.php_ : exemples de recherche de client en fonction de plusieurs critères
+
 _rechercheClientEnFonctionDuType.php_ : exemples de recherche en fonction du type de client (type 0 : client - 1 : tiers - 2 : payé par)
+
 
 ### Création d'un contact
 _creationClient.php_ : création d'un contact de type 'client'
+
 _creationClientPayePar.php_ : création d'un contact de type 'payé par' (le code client du tiers **codeTiers** est obligatoire)
+
 _creationClientTiers.php_ : création d'un contact de type 'tiers'
+
 
 ### Mise à jour d'un contact
 Dans ce cas, le **CodeClient** est obligatoire et on ajoute uniquement les données qu'on veut modifier
+
 _majMdpClient.php_ : modification du mot de passe du contact
+
 _modificationClient.php_ : exemple de donnée d'un contact qu'on peut modifier
+
 
 ### Optin
 _creationOptinClient.php_ : exemple pour créer un optin sur un contact
+
 _getOptinClient.php_ : exemple pour récupérer la liste des optins d'un contact
 
