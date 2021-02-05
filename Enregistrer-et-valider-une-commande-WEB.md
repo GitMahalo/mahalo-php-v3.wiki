@@ -3,7 +3,7 @@ Dans le dossier 'Commande', vous trouverez différents exemples en php pour la c
 
 Une fois la commande passée, il n'est pas possible de la modifier par WS.
 
-Le paramètre : **nePasModifierClient **
+Le paramètre : **nePasModifierClient**
 - 0 : écrase les données client lors de la validation de la commande. Il faut bien remettre toutes les données du client car celles absentes seront supprimées dans ce cas.
 - 1 : ne pas écraser les données client lors de la validation de la commande
 
