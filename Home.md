@@ -12,6 +12,3 @@ Elle vous permettra notamment dans le cadre d'une boutique en ligne :
 1. Chaque API peut-être valider individuellement via OPENAPI : 
 1. Grâce au repository https://github.com/GitMahalo/mahalo-php-v3, vous trouverez des exemples PHP fonctionnels
 1. Grâce à ce wiki, vous aurez accès à plus d'information fonctionnel et à des astuces, enchainements d'appels, bref à une information organisée et thématique
-
-## Connexion au backend Mahalo
-TODO
