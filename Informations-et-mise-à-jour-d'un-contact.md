@@ -1,4 +1,4 @@
-## Dossier 'client' 
+# Dossier 'client' 
 Partie donnant des exemples pour la création, modification ou consultation d'un contact.
 
 ### Recherche de contacts
