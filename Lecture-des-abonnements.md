@@ -1,1 +1,11 @@
-Lecture des abonnements
+# Dossier 'Abonnement'
+Partie donnant des exemples uniquement pour la lecture d'un abonnement. Pour la création d'un abonnement il faut passer par le WS d'une commande.
+
+
+## Consultation d'un abonnement
+L'exemple dans _listeAbonnement.php_ permet de récupérer une liste d'abonnement en fonction de différents critères 
+- **codeClient** : codeClient du contact
+- **refTitre** : référence du titre
+- **dateFinAbonnement** : permet de récupérer les abonnements en fonction de la date de fin
+
+Dans cet exemple, on a : _["dateFinAbonnement" => ["value" => ["2020-09-25",""], "matchMode" => "range"]_ qui signifie qu'on récupère uniquement les abonnements avec une date de fin supérieure à "2020-09-25".
