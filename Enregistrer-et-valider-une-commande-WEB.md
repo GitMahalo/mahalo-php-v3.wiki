@@ -16,10 +16,10 @@ Ce paramètre gère l'adresse de livraison en fonction de sa valeur :
 - 5 : nouvelle adresse temporaire de livraison sans création d'un nouveau client. Il faut ajouter les paramètres : civiliteLiv, nomLiv, prenomLiv, adresse2Liv, cpLiv, villeLiv, codeIsoPaysLiv (Obligatoire).
 - 7 : adresse de livraison du bénéficiaire identifie par le 'codeClientLiv'. Il faut ajouter le paramètre : codeClientLiv (Obligatoire).
 
-_commandeAboAdresseLiv.php_ : exemple d'une commande avec différents abonnements et différents types d'adresse de livraison
+_commandeAboAdresseLiv.php_ : exemple d'une commande avec les différents types d'adresse de livraison
 
 ### Le paramètre : **modePaiement**
-Ce paramètre gère le mode de paiement de la commande 👍 
+Ce paramètre gère le mode de paiement de la commande :
 - 1 : paiement par chèque 
 - 2 : paiement CB One shot (cf _commandeSimpleMultiOneShot.php_)
 - 3 : paiement par prélèvement SEPA / RIB (création de Mandat nécessaire en amont) ce mode de paiement est lié à la clé système ‘CREATE_REGLEMENT_FOR_RIB_COMMANDE’. (cf _commandeAboAvecMandatSepa.php_)
