@@ -11,7 +11,9 @@ Il existe différents type d'adresse (**typeAdresse**) :
 - 5 : adresse ponctuelle
 
 ### Remarque
-Lorsque on crée une commande via les WS avec **typeAdresseLiv** = 5 (c'est à dire une nouvelle adresse de livraison temporaire), cette adresse n'est pas visible dans la liste adresse ci-dessus.
+Lorsqu'on crée une commande via les WS avec **typeAdresseLiv** = 5 (c'est à dire une nouvelle adresse de livraison temporaire), cette adresse n'est pas visible dans la liste adresse ci-dessus.
 
 ## Mise à jour d'une adresse
-Pour la mise à jour d'une adresse 
+_majAdresse.php_ : Exemple pour la mise à jour d'une adresse non principale.
+
+majAdresseTemporaireLiv.php : Exemple pour la mise à jour d'une adresse qui a été crée lors d'une commande avec **typeAdresseLiv** = 5
