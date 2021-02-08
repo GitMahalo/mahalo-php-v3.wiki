@@ -17,10 +17,11 @@ Les principaux champs à compléter sont :
 ## Consultation d'une offre
 L'exemple dans _getTarif.php_ permet de récupérer un tarif en fonction de la **refTarif**.
 
-Pour rechercher une offre (cf _rechercheTarifsEnFonctionDunCritere.php_ et _rechercheTarifEnFonctionDePlusieursCriteres.php_), il est possible de filtrer sur un ou plusieurs critères. Par exemple : **codeTarif**, **invisible**, **refTitre**, **montantTtc**, **montantHt**, etc.
+Pour rechercher une offre (cf _rechercheTarifsEnFonctionDunCritere.php_ et _rechercheTarifEnFonctionDePlusieursCriteres.php_), il est possible de filtrer sur un ou plusieurs critères, comme par exemple : **codeTarif**, **invisible**, **refTitre**, **montantTtc**, **montantHt**, etc.
 
-Dans _rechercheTarifEnFonctionDeLOrigine.php_, on a plusieurs exemples de recherche qui permettent de récupérer les offres en fonction soit
-- de l'origine d'abonnement (**pc2.paramCs1.refCs** = 500) 
-- de l'origine de réabonnement (**pc2.paramCs1.refCs** = 506)
+Dans _rechercheTarifEnFonctionDeLOrigine.php_, on a plusieurs exemples de recherche qui permettent de récupérer les offres en fonction :
+- soit de l'origine d'abonnement (**pc2.paramCs1.refCs** = 500) 
+- soit de l'origine de réabonnement (**pc2.paramCs1.refCs** = 506)
+
 et du libellé correspondant (**libelleCs2**= 'XXX')
 
