@@ -1,38 +1,42 @@
 ## Dossier 'Commande'
 Dans le dossier 'Commande', vous trouverez différents exemples en php pour la création d'une commande WEB.
 
-Une fois la commande passée, il n'est pas possible de la modifier par WS.
+### Remarques
+- Une fois la commande passée, il n'est plus possible de la modifier via les WS.
+- Une fois la commande passée, il est possible de valider la commande soit par l'ihm soit par WS (cf _validationCommandeAbo.php_)
 
-
-Le paramètre : **nePasModifierClient**
+### Le paramètre : **nePasModifierClient**
 - 0 : écrase les données client lors de la validation de la commande. Il faut bien remettre toutes les données du client car celles absentes seront supprimées dans ce cas.
 - 1 : ne pas écraser les données client lors de la validation de la commande
 
-
-_commandeAboAdresseLiv.php_ : exemple d'une commande avec différents abonnements et différents types d'adresse de livraison 
-**typeAdresseLiv**: paramètre qui va gérer l'adresse de livraison en fonction de sa valeur 
+### Le paramètre : **typeAdresseLiv**
+Ce paramètre gère l'adresse de livraison en fonction de sa valeur :
 - 0 : adresse de livraison du 'codeClient'
 - 2 : nouvelle adresse de livraison avec création d'un nouveau client. Il faut ajouter les paramètres : civiliteLiv, nomLiv, prenomLiv, adresse2Liv, cpLiv, villeLiv, codeIsoPaysLiv (Obligatoire).
 - 5 : nouvelle adresse temporaire de livraison sans création d'un nouveau client. Il faut ajouter les paramètres : civiliteLiv, nomLiv, prenomLiv, adresse2Liv, cpLiv, villeLiv, codeIsoPaysLiv (Obligatoire).
-- 7 : adresse de livraison du beneficiaire identifie par le 'codeClientLiv'. Il faut ajouter le paramètre : codeClientLiv (Obligatoire).
+- 7 : adresse de livraison du bénéficiaire identifie par le 'codeClientLiv'. Il faut ajouter le paramètre : codeClientLiv (Obligatoire).
 
+_commandeAboAdresseLiv.php_ : exemple d'une commande avec différents abonnements et différents types d'adresse de livraison
 
-**modePaiement**: paramètre qui va gérer le mode de paiement de la commande
+### Le paramètre : **modePaiement**
+Ce paramètre gère le mode de paiement de la commande 👍 
 - 1 : paiement par chèque 
 - 2 : paiement CB One shot (cf _commandeSimpleMultiOneShot.php_)
-- 3 : paiement par prélèvement SEPA / RIB (creation de Mandat necessaire en amont) ce mode de paiement est lié à la clé système ‘CREATE_REGLEMENT_FOR_RIB_COMMANDE’. (cf _commandeAboAvecMandatSepa.php_)
+- 3 : paiement par prélèvement SEPA / RIB (création de Mandat nécessaire en amont) ce mode de paiement est lié à la clé système ‘CREATE_REGLEMENT_FOR_RIB_COMMANDE’. (cf _commandeAboAvecMandatSepa.php_)
 - 4 : paiement par virement 
 - 5 : paiement Paypal 
-- 6 : paiement par prélèvement CB (création de la CB necessaire en amont) (cf _commandeAboADLStripe.php_)
+- 6 : paiement par prélèvement CB (création de la CB nécessaire en amont) (cf _commandeAboADLStripe.php_)
 
+### Le paramètre : **pns**
+_commandeAboAvecPns.php_ : exemple pour forcer le Premier Numéro à Servir (pns) lors d'un abonnement ou d'un réabonnement.
 
-_commandeAboAvecPns.php_ : exemple pour forcer le Premier Numéro à Servir (pns) lors d'un abonnement ou d'un réabonnement
-pns : paramètre à ajouter sur la commande
+**pns**: paramètre à ajouter sur la commande
 Si la clé système 'COMMANDES_FIND_ABONNEMENTS_ECHUS' vaut True alors on ne tient pas compte du pns car il est calculé tout seul coté Aboweb et il n'y a pas besoin d'ajouter la paramètre refAboEchu (paramètre qui permet de donner la référence de l'abonnement à réabonner cf _commandePourReabo.php_). 
 La clé système : 'WS_FORCE_DEBUT_ABO', permet de forcer le pns pour un abonnement quand 'COMMANDES_FIND_ABONNEMENTS_ECHUS' vaut False.
 La clé système : 'WS_REABO_FORCE_PNS', permet de forcer le pns pour un réabonnement sur un tarif simple (ne fonctionne pas sur une formule)
 
-
+### Le paramètre : **refCs**
 _commandeAboALDirectAvecCS.php_ : exemple de commande avec des Codes de Sélection (CS) 
-**refCs**: référence du parametre CS obtenu par l'api aidesaisie
+**refCs**: correspond à la référence du paramètre CS obtenu par l'api aidesaisie
 Il est possible d'ajouter un CS sur un client, une facture, une ligne de facture ou un abonnement.
+
