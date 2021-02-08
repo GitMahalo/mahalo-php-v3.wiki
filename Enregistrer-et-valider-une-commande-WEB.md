@@ -40,3 +40,7 @@ _commandeAboALDirectAvecCS.php_ : exemple de commande avec des Codes de Sélecti
 **refCs**: correspond à la référence du paramètre CS obtenu par l'api aidesaisie
 Il est possible d'ajouter un CS sur un client, une facture, une ligne de facture ou un abonnement.
 
+### Recherche d'une commande passée
+_rechercheCommande.php_ : exemples de recherche de commandes passées avec comme critères : 
+- **noCommandeBoutique**: numéro de la commande de la boutique
+- **refAction** : référence de la commande
