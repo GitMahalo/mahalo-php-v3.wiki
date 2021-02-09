@@ -1,0 +1,13 @@
+# Dossier 'CodeSelection'
+
+## Lecture des CS
+_getCodeSelection.php_ : exemple d'appel WS pour récupérer les CS d'un client (**codeClient**).
+Le champs **crm** : 
+- 0 : par défaut, les CS ne font pas partie de la liste CRM
+- 1 : les CS font partie de la liste CRM 
+Si on veut la liste de tous les CS d'un client, il faut faire 2 appels WS l'un avec CRM = 0 et l'autre avec CRM = 1.
+
+
+## Mise à jour et création d'un CS
+_createCodeSelection.php_ : exemple pour la mise à jour d'un CS.
+Attention, ce WS annule et remplace les CS déjà présents. Il faut donc au préalable faire une lecture de tous les CS du client et repasser toute la liste. Les CS manquants seront supprimés pour le client.
