@@ -7,7 +7,7 @@ La recherche filtrée s'effectue grâce à la structure **filters**.
 Remarque, si on filtre sur plusieurs champs lors d'un appel WS, on a la notion de ‘ET’ entre les différents filtres. 
 Si on veut filtrer sur plusieurs champs avec la notion de 'OU', il faut faire différents appels WS. 
 
-Ce champ prend un objet au format JSON. La syntaxe de cet objet est la suivante : {"field": {"value": "valeur recherchée", "matchMode": "equals"}}
+Ce champ prend un objet au format JSON. La syntaxe de cet objet est la suivante : `{"field": {"value": "valeur recherchée", "matchMode": "equals"}}`
 
 La propriété **field** doit correspondre à une propriété de l'entité recherchée. Par exemple sur les clients, ça peut-être « email » ou « codeClient ».
 
