@@ -1,0 +1,33 @@
+# Définitions des champs usuels
+
+
+## Filters
+La recherche filtrée s'effectue grâce à la structure **filters**. 
+
+Remarque, si on filtre sur plusieurs champs lors d'un appel WS, on a la notion de ‘ET’ entre les différents filtres. 
+Si on veut filtrer sur plusieurs champs avec la notion de 'OU', il faut faire différents appels WS. 
+
+Ce champ prend un objet au format JSON. La syntaxe de cet objet est la suivante : {"field": {"value": "valeur recherchée", "matchMode": "equals"}}
+
+La propriété **field** doit correspondre à une propriété de l'entité recherchée. Par exemple sur les clients, ça peut-être « email » ou « codeClient ».
+
+La propriété **matchMode** peut prendre comme valeur _equals_(pour une recherche stricte), _contains_ou _startsWith_ ou _range_ (pour une recherche sur les dates).
+
+Il est possible de renseigner plusieurs conditions de recherche :
+{"field1": {"value": "valeur recherchée", "matchMode": "equals"}, "field2": {"value": "autre valeur recherchée", "matchMode": "contains"}}
+
+Utilisation du **+equals** pour la notion de **and** pour un même filtre :
+{\"montantTtc\": {\"value\": [0,1,2], \"matchMode\" : \"equals\"}} => montantTtc = 0 ou 1 ou 2\n
+{\"montantTtc\": {\"value\": [0,1,2], \"matchMode\" : \"+equals\"}} => montantTtc = 0 et 1 et 2\n
+
+
+## maxResults
+Ce champ est généralement obligatoire et limité à une valeur maximum de 100.
+
+
+## sortOrder
+Ce champ prend 1 ou -1, pour trier respectivement par valeur croissante ou décroissante.
+
+
+## sortField
+Ce champ permet de filtrer sur la colonne désignée.
