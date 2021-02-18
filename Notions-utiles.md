@@ -14,11 +14,11 @@ La propriété **field** doit correspondre à une propriété de l'entité reche
 La propriété **matchMode** peut prendre comme valeur _equals_(pour une recherche stricte), _contains_ou _startsWith_ ou _range_ (pour une recherche sur les dates).
 
 Il est possible de renseigner plusieurs conditions de recherche :
-{"field1": {"value": "valeur recherchée", "matchMode": "equals"}, "field2": {"value": "autre valeur recherchée", "matchMode": "contains"}}
+`{"field1": {"value": "valeur recherchée", "matchMode": "equals"}, "field2": {"value": "autre valeur recherchée", "matchMode": "contains"}}`
 
 Utilisation du **+equals** pour la notion de **and** pour un même filtre :
-{\"montantTtc\": {\"value\": [0,1,2], \"matchMode\" : \"equals\"}} => montantTtc = 0 ou 1 ou 2\n
-{\"montantTtc\": {\"value\": [0,1,2], \"matchMode\" : \"+equals\"}} => montantTtc = 0 et 1 et 2\n
+`{\"montantTtc\": {\"value\": [0,1,2], \"matchMode\" : \"equals\"}}` => montantTtc = 0 ou 1 ou 2\n
+`{\"montantTtc\": {\"value\": [0,1,2], \"matchMode\" : \"+equals\"}}` => montantTtc = 0 et 1 et 2\n
 
 
 ## maxResults
