@@ -27,6 +27,8 @@ Ce paramètre gère le mode de paiement de la commande :
 - 5 : paiement Paypal 
 - 6 : paiement par prélèvement CB (création de la CB nécessaire en amont) (cf _commandeAboADLStripe.php_)
 
+Remarque : pour passer une commande sur un tarif gratuit. il ne faut pas ajouter le paramètre **modePaiement**.
+
 ### Le paramètre : **pns**
 _commandeAboAvecPns.php_ : exemple pour forcer le Premier Numéro à Servir (pns) lors d'un abonnement ou d'un réabonnement.
 
