@@ -30,7 +30,7 @@ Ce paramètre gère le mode de paiement de la commande :
 Remarque : pour passer une commande sur un tarif gratuit. il ne faut pas ajouter le paramètre **modePaiement**.
 
 ### Le paramètre : **pns**
-_commandeAboAvecPns.php_ : exemple pour forcer le Premier Numéro à Servir (pns) lors d'un abonnement ou d'un réabonnement.
+_commandeAboAvecPns.php_ : exemple pour forcer le Premier Numéro à Servir (pns) lors d'un abonnement ou d'un réabonnement. (cf _commandeAboGratuit.php_)
 
 **pns**: paramètre à ajouter sur la commande
 Si la clé système 'COMMANDES_FIND_ABONNEMENTS_ECHUS' vaut True alors on ne tient pas compte du pns car il est calculé tout seul coté Aboweb et il n'y a pas besoin d'ajouter la paramètre refAboEchu (paramètre qui permet de donner la référence de l'abonnement à réabonner cf _commandePourReabo.php_). 
