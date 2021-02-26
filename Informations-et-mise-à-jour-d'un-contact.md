@@ -22,7 +22,7 @@ _creationClientTiers.php_ : création d'un contact de type 'tiers'
 
 
 ### Mise à jour d'un contact
-Dans ce cas, le **CodeClient** est obligatoire et on ajoute uniquement les données qu'on veut modifier
+Dans ce cas, on fait un appel PATCH avec **CodeClient** obligatoire et on ajoute uniquement les données qu'on veut modifier.
 
 _majMdpClient.php_ : modification du mot de passe du contact
 
