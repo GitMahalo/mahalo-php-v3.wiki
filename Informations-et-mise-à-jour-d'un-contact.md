@@ -28,6 +28,8 @@ _majMdpClient.php_ : modification du mot de passe du contact
 
 _modificationClient.php_ : exemple de donnée d'un contact qu'on peut modifier
 
+_majTypeClient.php_ : exemples de modification du type client ('normal' => 'tiers' et 'normal' => 'payé par')
+
 
 ### Optin
 _creationOptinClient.php_ : exemple pour créer un optin **refOptin** sur un contact
