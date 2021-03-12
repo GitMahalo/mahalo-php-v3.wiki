@@ -28,7 +28,7 @@ _majMdpClient.php_ : modification du mot de passe du contact
 
 _modificationClient.php_ : exemple de donnée d'un contact qu'on peut modifier
 
-_majTypeClient.php_ : exemples de modification du type client ('normal' => 'tiers' et 'normal' => 'payé par')
+_majTypeClient.php_ : exemples de modification du type client (client de type 'normal' devient client 'tiers' et client de type 'normal' devient client 'payé par'). Pour ce dernier cas, le champs **codeTiers** est obligatoire pour associé le contact tiers au contact payé par.
 
 
 ### Optin
