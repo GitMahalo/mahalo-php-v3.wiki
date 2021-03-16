@@ -6,6 +6,7 @@ _getCodeSelection.php_ : exemple d'appel WS pour récupérer les CS d'un client 
 Le champs **crm** : 
 - 0 : par défaut, les CS ne font pas partie de la liste CRM
 - 1 : les CS font partie de la liste CRM 
+
 Si on veut la liste de tous les CS d'un client, il faut faire 2 appels WS l'un avec CRM = 0 et l'autre avec CRM = 1.
 
 
