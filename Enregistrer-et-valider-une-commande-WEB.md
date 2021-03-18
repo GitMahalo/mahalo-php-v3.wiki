@@ -43,7 +43,7 @@ _commandeAboALDirectAvecCS.php_ : exemple de commande avec des Codes de Sélecti
 Il est possible d'ajouter un CS sur un client, une facture, une ligne de facture ou un abonnement.
 
 ### Le paramètre : **noCommandeBoutique**
-Ce paramètre correspond au numéro de commande coté éditeur (non obligatoire).
+Ce paramètre correspond au numéro de commande coté éditeur (non obligatoire). 
 
 ### Recherche d'une commande passée
 _rechercheCommande.php_ : exemples de recherche de commandes passées avec comme critères : 
