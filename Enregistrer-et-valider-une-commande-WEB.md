@@ -40,7 +40,9 @@ La clé système : 'WS_REABO_FORCE_PNS', permet de forcer le pns pour un réabon
 ### Le paramètre : **refCs**
 _commandeAboALDirectAvecCS.php_ : exemple de commande avec des Codes de Sélection (CS) 
 **refCs**: correspond à la référence du paramètre CS obtenu par l'api aidesaisie
+
 Il est possible d'ajouter un CS sur une facture, une ligne de facture ou un abonnement.
+
 Pour modifier les CS d'un client, c'est possible lors de la commande si on est avec **nePasModifierClient** = 0. Donc pour éviter d'écraser des données, il est préférable d'utiliser les appels WS d'ajout et modification d'un CS.
 
 ### Le paramètre : **noCommandeBoutique**
