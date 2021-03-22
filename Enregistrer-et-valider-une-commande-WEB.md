@@ -48,6 +48,9 @@ Pour modifier les CS d'un client, c'est possible lors de la commande si on est a
 ### Le paramètre : **noCommandeBoutique**
 Ce paramètre correspond au numéro de commande coté éditeur (non obligatoire). Quand il est renseigné il doit être unique.
 
+### Le paramètre : **cs9** ( = origine d’abonnement)
+Ce paramètre permet d'ajouter un code origine sur les tarifs de type formule. Sa taille maximum vaut 20 caractères. Par défaut on met : ‘ABM’.
+
 ### Recherche d'une commande passée
 _rechercheCommande.php_ : exemples de recherche de commandes passées avec comme critères : 
 - **noCommandeBoutique**: numéro de la commande de la boutique
