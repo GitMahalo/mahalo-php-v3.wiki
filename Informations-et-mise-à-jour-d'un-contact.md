@@ -12,7 +12,7 @@ _rechercheClientCriteresMultiples.php_ : exemples de recherche de client en fonc
 
 _rechercheClientEnFonctionDuType.php_ : exemples de recherche en fonction du type de client **typeClient** (type 0 : client - 1 : tiers - 2 : payé par)
 
-_Remarque _: pour la recherche avec le critère **creation**, il faut préciser la table car il peut y avoir confusion. Ainsi ca peut être : **adr.creation** pour une recherche sur la table des adresses, ou **c.creation** pour une recherche sur la table des clients.
+_Remarque_: pour la recherche avec le critère **creation**, il faut préciser la table car il peut y avoir confusion. Ainsi ca peut être : **adr.creation** pour une recherche sur la table des adresses, ou **c.creation** pour une recherche sur la table des clients.
 
 ### Création d'un contact
 _creationClient.php_ : création d'un contact de type 'client'
