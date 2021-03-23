@@ -6,12 +6,13 @@ _getClient.php_ : exemple d'une recherche en fonction du **codeClient**
 
 _getClientCreatedToday.php_  : exemple pour récupérer les clients créés aujourd'hui depuis minuit
 
-_rechercheClient.php_ : exemples de recherche de client en fonction d'un seul critère (**email**, **téléphone**, **portable**, **ancienCode**)
+_rechercheClient.php_ : exemples de recherche de client en fonction d'un seul critère (**email**, **téléphone**, **portable**, **ancienCode**, **creation**)
 
 _rechercheClientCriteresMultiples.php_ : exemples de recherche de client en fonction de plusieurs critères
 
 _rechercheClientEnFonctionDuType.php_ : exemples de recherche en fonction du type de client **typeClient** (type 0 : client - 1 : tiers - 2 : payé par)
 
+_Remarque _: pour la recherche avec le critère **creation**, il faut préciser la table car il peut y avoir confusion. Ainsi ca peut être : **adr.creation** pour une recherche sur la table des adresses, ou **c.creation** pour une recherche sur la table des clients.
 
 ### Création d'un contact
 _creationClient.php_ : création d'un contact de type 'client'
