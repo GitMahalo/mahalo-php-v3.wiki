@@ -11,6 +11,8 @@ Ce champ prend un objet au format JSON. La syntaxe de cet objet est la suivante 
 
 La propriété **field** doit correspondre à une propriété de l'entité recherchée. Par exemple sur les clients, ça peut-être « email » ou « codeClient ».
 
+_Remarque :_ il est possible qu'une propriété **field** soit présente sur plusieurs entités recherchées. Par exemple, **creation** commun aux clients et aux adresses, donc pour différencier sur quelle table on veut pointer, on préfixe : **c.creation** pour faire référence aux clients ou **adr.creation** pour faire référence aux adresses .
+
 La propriété **matchMode** peut prendre comme valeur _equals_(pour une recherche stricte), _contains_ou _startsWith_ ou _range_ (pour une recherche sur les dates).
 
 Il est possible de renseigner plusieurs conditions de recherche :
