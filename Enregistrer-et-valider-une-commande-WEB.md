@@ -46,12 +46,17 @@ Il est possible d'ajouter un CS sur une facture, une ligne de facture ou un abon
 Pour modifier les CS d'un client, c'est possible lors de la commande si on est avec **nePasModifierClient** = 0. Donc pour éviter d'écraser des données, il est préférable d'utiliser les appels WS d'ajout et modification d'un CS.
 
 ### Le paramètre : **noCommandeBoutique**
-Ce paramètre correspond au numéro de commande coté éditeur (non obligatoire). Quand il est renseigné il doit être unique.
+Ce paramètre correspond au numéro de commande coté éditeur (non obligatoire). Quand il est renseigné il doit être unique sinon on renvoie une erreur.
 
 ### Le paramètre : **cs9** ( = origine d’abonnement)
 Ce paramètre permet d'ajouter un code origine sur les tarifs de type formule. Sa taille maximum vaut 20 caractères. Par défaut on met : ‘ABM’.
 
 ### Recherche d'une commande passée
 _rechercheCommande.php_ : exemples de recherche de commandes passées avec comme critères : 
-- **noCommandeBoutique**: numéro de la commande de la boutique
+- **noCommandeBoutique**: numéro unique de la commande de la boutique
 - **refAction** : référence de la commande
+
+### Changement d'adresse d'un client
+_commandeChangementAdresse.php_ : exemples de changement d'adresse d'un contact en passant par le WS commande. Il est possible de passer la **refAdresse** que l'on modifie avec les champs 'adresse'. Si **refAdresse** non présent alors on modifie l'adresse principale du client.
+
+Pour ne pas perdre de données déjà existantes, il est fortement conseillé de renseigner tous les champs 'adresse'.
