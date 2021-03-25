@@ -18,7 +18,7 @@ La propriété **matchMode** peut prendre comme valeur _equals_(pour une recherc
 Il est possible de renseigner plusieurs conditions de recherche :
 `{"field1": {"value": "valeur recherchée", "matchMode": "equals"}, "field2": {"value": "autre valeur recherchée", "matchMode": "contains"}}`
 
-_Remarque :_ la notion de ‘OR’ entre 2 filtres différents (‘email’ et ‘codeClient’ par exemple) n’existe pas sur nos WS. Pour répondre à ce besoin, il faut faire 2 appels WS différents. 
+_Remarque :_ la notion de **or** entre 2 filtres différents (‘email’ et ‘codeClient’ par exemple) n’existe pas sur nos WS. Pour répondre à ce besoin, il faut faire 2 appels WS différents. 
 
 Utilisation du **+equals** pour la notion de **and** pour un même filtre :
 
