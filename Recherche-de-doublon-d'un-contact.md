@@ -1,4 +1,4 @@
-# Doublon d'un contact
+# Recherche de doublon d'un contact
 
 Il existe 2 façons de rechercher un contact en doublon :
 - en utilisant les filtres
