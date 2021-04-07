@@ -1,5 +1,18 @@
 # Doublon d'un contact
 
-## Recherche de doublon à l'aide des filtres
+Il existe 2 façons de rechercher un contact en doublon :
+- en utilisant les filtres
+- via un appel WS 
 
-Il est possible de rechercher les contacts en faisant une recherche de client avec différents critères (**nom**, **prenom**, **email**, **cp**, ...)
+## Recherche de doublon à l'aide des filtres
+Il est possible de rechercher les contacts en faisant une recherche de client avec différents critères (**nom**, **prenom**, **email**, **cp**, ...). cf _rechercheClientCriteresMultiples.php_ 
+
+## Recherche de doublon via un appel WS
+_listeClientsEnDoublon.php_ : exemple pour rechercher une liste de contact en doublon en fonction des critères de doublon définis sur la société. 
+
+En paramètre d'entrée la **refSociete** et le **contact** sont obligatoires. Dans **contact**, il faut y mettre les valeurs qui seront testées.
+
+En retour :
+- soit on récupère une liste vide donc pas de correspondance.
+- soit on a une liste avec 1 seule résultat qui probablement correspond au contact passé en paramètre. 
+- soit on a une liste avec plusieurs résultats et donc il n'est pas possible de déterminer lequel est le bon.
