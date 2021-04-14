@@ -7,7 +7,7 @@ _creationCarteBancaire.php_ : exemple d'appel WS pour la création d'une carte b
 - **firstNumbers** : premiers chiffres d'une cb
 - **lastNumbers** : derniers chiffres d'une cb
 - **titulaire** : nom prénom du titulaire de la cb
-- **refPrestataire** : Référence du prestataire de paiement, si non présent, le prestataire sera déduit du paramétrage de la société
+- **refPrestataire** : Référence du prestataire de paiement (la valeur refPrestataire est à adapter selon l'éditeur). Si non présent, le prestataire sera déduit du paramétrage de la société 
 
 ### Cas particulier : l'appelant a fait une emprunte de la carte bancaire avec Paybox
 Pour les paiements via Paybox, les champs utilisés sont : **token**, **dateVal** et **cbCode**. Ainsi dans le cas où une emprunte de la CB a déjà été créé côté appelant alors ces 3 champs sont obligatoires pour la création d'une CB. (cf _ajoutCBApresPriseDEmpruntePaybox.php_)
