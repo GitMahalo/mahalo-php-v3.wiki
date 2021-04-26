@@ -5,7 +5,7 @@ Il existe 2 façons de rechercher un contact en doublon :
 - via un appel WS 
 
 ## Recherche de doublon à l'aide des filtres
-Il est possible de rechercher les contacts en faisant une recherche de client avec différents critères (**nom**, **prenom**, **email**, **cp**, ...). cf _rechercheClientCriteresMultiples.php_ 
+Il est possible de rechercher les contacts en faisant une recherche de client avec différents critères (**nom**, **prenom**, **email**, **cp**, ...). cf [rechercheClientCriteresMultiples.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/client/rechercheClientCriteresMultiples.php)
 
 ## Recherche de doublon via un appel WS
 _listeClientsEnDoublon.php_ : exemple pour rechercher une liste de contact en doublon en fonction des critères de doublon définis sur la société. 
