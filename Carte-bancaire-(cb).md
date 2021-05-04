@@ -1,7 +1,7 @@
 # Dossier 'Cartebancaire'
 
 ## Création d'une carte bancaire
-_[creationCarteBancaire.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/cartebancaire/creationCarteBancaire.php)_ : exemple d'appel WS pour la création d'une carte bancaire avec comme champs à renseigner :
+[creationCarteBancaire.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/cartebancaire/creationCarteBancaire.php) : exemple d'appel WS pour la création d'une carte bancaire avec comme champs à renseigner :
 - **token** : Obligatoire
 - **dateVal** : date d'expiration de la cb au format 'yyMM' (Obligatoire pour les traitements de relance de CB expirés, et Obligatoire pour l'utilisation de Paybox)
 - **firstNumbers** : premiers chiffres d'une cb
