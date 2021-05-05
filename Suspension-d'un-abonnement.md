@@ -1,18 +1,5 @@
-# Test
-## Test 2
-### Test 3
+# Dossier '[suspension](https://github.com/GitMahalo/mahalo-php-v3/tree/master/suspension)'
 
-    class Simple{  
-        public static void main(String args[]){  
-            System.out.println("Hello Java");  
-        }  
-    }
 
-Test
-> Test
-> Test
-> Test
-
-Test
-***
-Test
+## Récupération des motifs de suspensions
+[listeMotifsSuspensions.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/suspension/listeMotifsSuspensions.php) : exemple qui récupère l'ensemble de la liste des motifs de suspensions
