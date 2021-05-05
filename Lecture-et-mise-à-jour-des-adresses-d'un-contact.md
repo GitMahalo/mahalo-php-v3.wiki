@@ -2,6 +2,8 @@
 
 
 ## Lecture des adresses d'un contact
+[getAdresse.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/adresse/getAdresse.php) : exemple pour récupérer une adresse en fonction de la **refAdresse**
+
 [getAdressesNonPrincipales.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/adresse/getAdressesNonPrincipales.php) : exemple pour récupérer les adresses non principales d'un contact en fonction du **codeClient** (Obligatoire)
 Il existe différents type d'adresse (**typeAdresse**) :
 - 1 : adresse de livraison
