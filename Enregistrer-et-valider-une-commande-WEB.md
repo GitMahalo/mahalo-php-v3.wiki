@@ -41,7 +41,8 @@ La clé système : 'WS_REABO_FORCE_PNS', permet de forcer le pns pour un réabon
 
 ### Le paramètre : **refCs**
 [commandeAboALDirectAvecCS.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/commandeAboALDirectAvecCS.php) : exemple de commande avec des codes de sélection (= CS) 
-**refCs**: correspond à la référence CS obtenu par l'api '[aidesaisie](https://github.com/GitMahalo/mahalo-php-v3/tree/master/aidesaisie)'
+
+**refCs** : correspond à la référence CS obtenu par l'api : '[aidesaisie](https://github.com/GitMahalo/mahalo-php-v3/tree/master/aidesaisie)'
 
 Il est possible d'ajouter un CS sur une facture, une ligne de facture ou un abonnement.
 
