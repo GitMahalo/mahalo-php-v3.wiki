@@ -1,4 +1,4 @@
-# Dossier 'CodeSelection'
+# Dossier '[codeSelection](https://github.com/GitMahalo/mahalo-php-v3/tree/master/codeSelection)'
 
 ## Lecture des CS
 [getCodeSelection.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/codeSelection/getCodeSelection.php) : exemple d'appel WS pour récupérer les CS d'un client (**codeClient**).
