@@ -14,5 +14,5 @@ En paramètre d'entrée la **refSociete** et le **contact** sont obligatoires. D
 
 En retour :
 - soit on récupère une liste vide donc pas de correspondance.
-- soit on a une liste avec 1 seule résultat qui probablement correspond au contact passé en paramètre. 
+- soit on a une liste avec 1 seule résultat qui correspond fortement au contact passé en paramètre. 
 - soit on a une liste avec plusieurs résultats et donc il n'est pas possible de déterminer lequel est le bon.
