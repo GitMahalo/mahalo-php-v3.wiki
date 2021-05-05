@@ -1,9 +1,9 @@
-# Dossier 'Abonnement'
+# Dossier '[abonnement](https://github.com/GitMahalo/mahalo-php-v3/tree/master/abonnement)'
 Partie donnant des exemples uniquement pour la lecture d'un abonnement. Pour la création d'un abonnement il faut passer par le WS d'une commande.
 
 
 ## Consultation d'un abonnement
-L'exemple dans _listeAbonnement.php_ permet de récupérer une liste d'abonnement en fonction de différents critères 
+L'exemple dans [listeAbonnement.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/abonnement/listeAbonnement.php) permet de récupérer une liste d'abonnement en fonction de différents critères 
 - **codeClient** : codeClient du contact
 - **refTitre** : référence du titre
 - **dateFinAbonnement** : permet de récupérer les abonnements en fonction de la date de fin
