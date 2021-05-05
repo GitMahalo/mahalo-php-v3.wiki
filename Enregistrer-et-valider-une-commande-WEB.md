@@ -29,12 +29,14 @@ Ce paramètre gère le mode de paiement de la commande :
 
 Remarque : pour passer une commande sur un tarif gratuit. il ne faut pas ajouter le paramètre **modePaiement**. (cf [commandeAboGratuit.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/commandeAboGratuit.php))
 
-### Le paramètre : **pns**
-[commandeAboAvecPns.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/commandeAboAvecPns.php) : exemple pour forcer le Premier Numéro à Servir (pns) lors d'un abonnement ou d'un réabonnement. 
+### Le paramètre : **pns** (= premier numéro à servir)
+[commandeAboAvecPns.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/commandeAboAvecPns.php) : exemple pour forcer le premier numéro à servir (= pns) lors d'un abonnement ou d'un réabonnement. 
 
 **pns**: paramètre à ajouter sur la commande
-Si la clé système 'COMMANDES_FIND_ABONNEMENTS_ECHUS' vaut True alors on ne tient pas compte du pns car il est calculé tout seul coté Aboweb et il n'y a pas besoin d'ajouter la paramètre **refAboEchu**(paramètre qui permet de donner la référence de l'abonnement à réabonner cf [commandePourReabo.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/commandePourReabo.php)). 
+Si la clé système 'COMMANDES_FIND_ABONNEMENTS_ECHUS' vaut True alors on ne tient pas compte du pns car il est calculé tout seul coté Aboweb et il n'y a pas besoin d'ajouter la paramètre **refAboEchu** (paramètre qui permet de donner la référence de l'abonnement à réabonner cf [commandePourReabo.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/commandePourReabo.php)). 
+
 La clé système : 'WS_FORCE_DEBUT_ABO', permet de forcer le pns pour un abonnement quand 'COMMANDES_FIND_ABONNEMENTS_ECHUS' vaut False.
+
 La clé système : 'WS_REABO_FORCE_PNS', permet de forcer le pns pour un réabonnement sur un tarif simple (ne fonctionne pas sur une formule)
 
 ### Le paramètre : **refCs**
