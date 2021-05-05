@@ -1,4 +1,4 @@
-## Dossier 'Commande'
+## Dossier '[commande](https://github.com/GitMahalo/mahalo-php-v3/tree/master/commande)'
 Dans le dossier '[commande](https://github.com/GitMahalo/mahalo-php-v3/tree/master/commande)', vous trouverez différents exemples en php pour la création d'une commande WEB.
 
 ### Remarques
