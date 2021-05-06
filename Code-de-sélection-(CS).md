@@ -1,6 +1,5 @@
 # Dossier '[codeSelection](https://github.com/GitMahalo/mahalo-php-v3/tree/master/codeSelection)' et '[aidesaisie](https://github.com/GitMahalo/mahalo-php-v3/tree/master/aidesaisie)'
 
-**CS** = code de sélection
 
 ## Ensemble des CS disponibles
 [getAideSaisie.php](https://github.com/GitMahalo/mahalo-php-v3/tree/master/aidesaisie/getAideSaisie.php) : exemple pour voir la liste complète des CS disponibles sur un éditeur.
