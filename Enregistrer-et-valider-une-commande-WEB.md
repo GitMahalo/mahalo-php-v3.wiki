@@ -63,3 +63,11 @@ Ce paramètre permet d'ajouter un code origine sur les tarifs de type formule. S
 [commandeChangementAdresse.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/commandeChangementAdresse.php): exemples de changement d'adresse d'un contact en passant par le WS commande. Il est possible de passer la **refAdresse** que l'on modifie avec les champs 'adresse'. Si **refAdresse** non présent alors on modifie l'adresse principale du client.
 
 Pour ne pas perdre de données déjà existantes, il est fortement conseillé de renseigner tous les champs 'adresse'.
+
+### Les paramètres : **codeTarif** et **refTarif**
+L'un de ces 2 champs est obligatoire. Ces valeurs sont obtenues par l'api [tarif](getTarif.php).
+**codeTarif** : code du tarif d'abonnement (peut ne pas être unique)
+**refTarif** : référence unique du tarif d'abonnement
+
+Pour le visuel de l'ihm, le mieux est de compléter ces 2 champs lors de la commande.
+
