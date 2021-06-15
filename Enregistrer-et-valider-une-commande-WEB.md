@@ -67,9 +67,8 @@ Pour ne pas perdre de données déjà existantes, il est fortement conseillé de
 ### Les paramètres : **codeTarif** et **refTarif**
 L'un de ces 2 champs est obligatoire. Ces valeurs sont obtenues par l'api [tarif](https://github.com/GitMahalo/mahalo-php-v3/tree/master/tarif/getTarif.php).
 
-**codeTarif** : code du tarif d'abonnement
-
-**refTarif** : référence unique du tarif d'abonnement
+- **codeTarif** : code du tarif d'abonnement
+- **refTarif** : référence unique du tarif d'abonnement
 
 Pour le visuel dans l'ihm, le mieux est de compléter ces 2 champs lors de la commande.
 
