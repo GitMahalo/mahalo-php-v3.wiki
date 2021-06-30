@@ -6,7 +6,7 @@ En preprod : l'url d'appel du token d'authentification est : https://portal-prep
 En prod : l'url d'appel du token d'authentification est : https://portal.mahalo-app.io/oauth/token
 
 ## Paramètres d'entrée
-**username** : votre login (par exemple : admin.webservices@XXXX.com
+**username** : votre login (par exemple : admin.webservices@XXXX.com)
 
 **password** : votre mot de passe
 
