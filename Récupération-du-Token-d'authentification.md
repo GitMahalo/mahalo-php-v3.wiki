@@ -1,0 +1,15 @@
+# Récupération du Token d'authentification
+
+## URL d'appel 
+En preprod : l'url d'appel du token d'authentification est : https://portal-preprod.mahalo-app.io/oauth/token 
+En prod : l'url d'appel du token d'authentification est : https://portal.mahalo-app.io/oauth/token
+
+## Paramètres d'entrée
+**username** : votre login (par exemple : admin.webservices@XXXX.com
+**password** : votre mot de passe
+
+## En sortie
+On récupère le token. Il permet d'utiliser l’authentification bearer token pour les autres appels WS.
+
+![](C:\Users\abelin\OneDrive - TBS GROUP PURCHASE\Bureau\ImageAuthentification.png)
+
