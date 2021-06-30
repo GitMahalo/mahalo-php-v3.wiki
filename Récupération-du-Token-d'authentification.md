@@ -11,5 +11,4 @@ En prod : l'url d'appel du token d'authentification est : https://portal.mahalo-
 ## En sortie
 On récupère le token. Il permet d'utiliser l’authentification bearer token pour les autres appels WS.
 
-![](C:\Users\abelin\OneDrive - TBS GROUP PURCHASE\Bureau\ImageAuthentification.png)
 
