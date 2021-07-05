@@ -10,6 +10,8 @@ En prod : l'url d'appel du token d'authentification est : https://portal.mahalo-
 
 **password** : votre mot de passe
 
+Il faut aussi ajouter obligatoirement dans le Header : _'Authorization: Basic YWJvd2ViOg=='_
+
 ## En sortie
 On récupère le token. Il permet d'utiliser l’authentification bearer token pour les autres appels WS.
 
