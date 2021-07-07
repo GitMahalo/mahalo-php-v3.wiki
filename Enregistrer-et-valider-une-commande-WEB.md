@@ -7,7 +7,7 @@ Dans le dossier '[commande](https://github.com/GitMahalo/mahalo-php-v3/tree/mast
 
 ### Le paramètre : **nePasModifierClient**
 - 0 : écrase les données client lors de la validation de la commande. Il faut bien remettre toutes les données du client car celles absentes seront supprimées dans ce cas.
-- 1 : ne pas écraser les données client lors de la validation de la commande
+- 1 : ne pas écraser les données client lors de la validation de la commande (recommandé)
 
 ### Les paramètres : **codeTarif** et **refTarif**
 L'un de ces 2 champs est obligatoire. Ces valeurs sont obtenues par l'api [tarif](https://github.com/GitMahalo/mahalo-php-v3/tree/master/tarif/getTarif.php).
