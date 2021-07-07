@@ -52,7 +52,7 @@ Pour modifier les CS d'un client, c'est possible lors de la commande si on est a
 Ce paramètre correspond au numéro de commande coté éditeur (non obligatoire).
 
 ### Le paramètre : **cs9** ( = origine abonnement)
-Ce paramètre permet d'ajouter un code origine abonnement sur les tarifs de type formule. Sa taille maximum vaut 20 caractères. Par défaut on met : ‘ABM’. [cf commandeAboAvecCodeOrigine.php](https://github.com/GitMahalo/mahalo-php-v3/blob/0f2c0d783971a70e66e1ed1545a0bbf53cccb151/commande/commandeAboAvecCodeOrigine.php)
+Ce paramètre permet d'ajouter un code origine abonnement sur les tarifs de type formule. Sa taille maximum vaut 20 caractères. Par défaut on met : ‘ABM’. ([cf commandeAboAvecCodeOrigine.php](https://github.com/GitMahalo/mahalo-php-v3/blob/0f2c0d783971a70e66e1ed1545a0bbf53cccb151/commande/commandeAboAvecCodeOrigine.php))
 
 ### Le paramètre : **cs10** ( = référence origine)
 Ce paramètre permet d'ajouter une référence  origine sur l'abonnement.
