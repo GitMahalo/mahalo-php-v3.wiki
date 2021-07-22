@@ -31,9 +31,9 @@ Utilisation du **+equals** pour la notion de **and** pour un même filtre :
 Ce champ est généralement obligatoire et limité à une valeur maximum de 100.
 
 
-## sortOrder
-Ce champ prend 1 ou -1, pour trier respectivement par valeur croissante ou décroissante.
+## sortOrder / sortField
+Ces 2 champs sont à utiliser ensemble.
 
+**sortOrder**: Ce champ prend 1 ou -1, pour trier respectivement par valeur croissante ou décroissante.
 
-## sortField
-Ce champ permet de filtrer sur la colonne désignée.
+**sortField**: Ce champ permet de filtrer sur la colonne désignée.
