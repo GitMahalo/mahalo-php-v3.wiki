@@ -2,9 +2,9 @@
 
 
 ## Ensemble des CS disponibles
+[getAllCS.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/codeSelection/getAllCS.php) : exemple d'appel WS pour récupérer la liste des CS disponibles pour un éditeur. **maxResults** : obligatoire compris entre 1 et 100. Il est possible de trier la liste retournée et d'ajouter un filtre.
+
 [getAideSaisie.php](https://github.com/GitMahalo/mahalo-php-v3/tree/master/aidesaisie/getAideSaisie.php) : exemple pour voir la liste des CS sans les crm disponibles sur un éditeur. WS devenu obsolète.
-
-
 
 ## Lecture des CS
 [getCodeSelection.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/codeSelection/getCodeSelection.php) : exemple d'appel WS pour récupérer les CS d'un client (**codeClient**).
