@@ -65,6 +65,9 @@ Ce paramètre permet d'ajouter un code origine abonnement sur les tarifs de type
 ### Le paramètre : **cs10** ( = référence origine)
 Ce paramètre permet d'ajouter une référence  origine sur l'abonnement.
 
+### Remise sur une ligne de commande
+[commandeAboAvecRemise.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/commandeAboAvecRemise.php): exemple pour mettre une remise sur une ligne de commande avec le paramètre : **tauxRemise** qui correspond au pourcentage à appliquer sur le montant.
+
 ### Recherche d'une commande passée
 [rechercheCommande.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/rechercheCommande.php) : exemples de recherche de commandes passées avec comme critères : 
 - **noCommandeBoutique**: numéro unique de la commande de la boutique
