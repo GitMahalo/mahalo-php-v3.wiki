@@ -1,5 +1,10 @@
 # Dossier '[cartebancaire](https://github.com/GitMahalo/mahalo-php-v3/tree/master/cartebancaire)'
 
+## Lecture d'une carte bancaire d'un client
+[getCarteBancaireClient.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/client/getCarteBancaireClient.php) : exemple de lecture d'une carte bancaire pour un client donné.
+
+Champs en retour : **refCb**/ **cbTitulaire** / **cbIdPsp** / **cbCode** / **cbNumero** / **cbExpire** / **cbCreation** / **cbRefPrestataire** / **cbPrestataire**
+
 ## Création d'une carte bancaire
 [creationCarteBancaire.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/cartebancaire/creationCarteBancaire.php) : exemple d'appel WS pour la création d'une carte bancaire avec comme champs à renseigner :
 - **token** : Obligatoire
