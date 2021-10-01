@@ -73,8 +73,8 @@ La gestion des fdp est gérée en fonction de la donnée **GERER_FRAIS_PORT** de
 
 - Si **GERER_FRAIS_PORT** = FALSE sur la société ALORS Aboweb ne calcule pas les FPDS, on prend ceux de la commande
 - Si **GERER_FRAIS_PORT** = TRUE sur la société ALORS
-> > > - Si **WS_CALCUL_FDP_PAR_ABOWEB** est à F (valeur par défaut) ALORS Aboweb ne calcule pas les FPDS, on prend ceux de la commande
-> > > - Si WS_CALCUL_FDP_PAR_ABOWEB est à T ALORS on ignore la ligne ABOSHOP_SHOP_FDP_WEB de la commande, et on laisse Aboweb calculer les FDPS
+* * Si **WS_CALCUL_FDP_PAR_ABOWEB** = FALSE (valeur par défaut) ALORS Aboweb ne calcule pas les FPDS, on prend ceux de la commande
+* * Si **WS_CALCUL_FDP_PAR_ABOWEB** = TRUE ALORS on ignore la ligne ABOSHOP_SHOP_FDP_WEB de la commande, et on laisse Aboweb calculer les FDPS
 
 ### Recherche d'une commande passée
 [rechercheCommande.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/rechercheCommande.php) : exemples de recherche de commandes passées avec comme critères : 
