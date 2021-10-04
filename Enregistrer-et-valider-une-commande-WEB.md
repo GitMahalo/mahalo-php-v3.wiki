@@ -68,14 +68,6 @@ Ce paramètre permet d'ajouter une référence  origine sur l'abonnement.
 ### Remise sur une ligne de commande
 [commandeAboAvecRemise.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/commandeAboAvecRemise.php): exemple pour mettre une remise sur une ligne de commande avec le paramètre : **tauxRemise** qui correspond au pourcentage à appliquer sur le montant.
 
-### Gestion des frais de port sur une commande
-La gestion des fdp est gérée en fonction de la donnée **GERER_FRAIS_PORT** de la société et des clés systèmes : **WS_CALCUL_FDP_PAR_ABOWEB** et **ABOSHOP_SHOP_FDP_WEB**.
-
-- Si **GERER_FRAIS_PORT** = FALSE sur la société ALORS Aboweb ne calcule pas les FPDS, on prend ceux de la commande
-- Si **GERER_FRAIS_PORT** = TRUE sur la société ALORS
-  * Si **WS_CALCUL_FDP_PAR_ABOWEB** = FALSE (valeur par défaut) ALORS Aboweb ne calcule pas les FPDS, on prend ceux de la commande
-  * Si **WS_CALCUL_FDP_PAR_ABOWEB** = TRUE ALORS on ignore la ligne ABOSHOP_SHOP_FDP_WEB de la commande, et on laisse Aboweb calculer les FDPS
-
 ### Recherche d'une commande passée
 [rechercheCommande.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/rechercheCommande.php) : exemples de recherche de commandes passées avec comme critères : 
 - **noCommandeBoutique**: numéro unique de la commande de la boutique
