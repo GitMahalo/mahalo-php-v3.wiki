@@ -11,6 +11,6 @@ L'exemple dans [listeAbonnement.php](https://github.com/GitMahalo/mahalo-php-v3/
 Dans cet exemple, on a : _["dateFinAbonnement" => ["value" => ["2020-09-25",""], "matchMode" => "range"]_ qui signifie qu'on récupère uniquement les abonnements avec une date de fin supérieure à "2020-09-25".
 
 
-L'exemple dans [listeAbonnementAvecCodePrescripteur.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/abonnement/listeAbonnementAvecCodePrescripteur.php) permet de récupérer une liste d'abonnement dont le **codePrescripteur** = xxx ou le **codeClient** = xxx. Il faut passer directement par les paramètres : **codeClient** = xxx et **withSouscripteur** = 1.
-
-_Remarque_: la recherche par le filtre du **codePrescripteur** ne fonctionne pas.
+2 cas de recherche lié au **codePrescripteur** dans le fichier [listeAbonnementAvecCodePrescripteur.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/abonnement/listeAbonnementAvecCodePrescripteur.php) :
+- 1er cas : on récupère tous les abonnements dont le **codePrescripteur** = xxx. Il faut passer par le filtre le champ : **codePrescripteur.codeClient**
+- 2ieme cas : on récupère une liste d'abonnement dont le **codePrescripteur** = xxx ou le **codeClient** = xxx. Il faut passer directement par les paramètres : **codeClient** = xxx et **withSouscripteur** = 1.
