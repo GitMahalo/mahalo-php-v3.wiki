@@ -75,7 +75,7 @@ Ce paramètre permet d'ajouter une référence  origine sur l'abonnement.
 ### Le paramètre : **codePrescripteur**
 Ce paramètre permet d'ajouter un code client de type prescripteur sur l'abonnement.
 
-(cf [commandeAboAvecCodePrescripteur.php](https://github.com/GitMahalo/mahalo-php-v3/blob/0f2c0d783971a70e66e1ed1545a0bbf53cccb151/commande/commandeAboAvecCodePrescripteur.php))
+(cf [commandeAboAvecCodePrescripteur.php](https://github.com/GitMahalo/mahalo-php-v3/commande/commandeAboAvecCodePrescripteur.php))
 
 ### Remise sur une ligne de commande
 [commandeAboAvecRemise.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/commandeAboAvecRemise.php): exemple pour mettre une remise sur une ligne de commande avec le paramètre : **tauxRemise** qui correspond au pourcentage à appliquer sur le montant.
