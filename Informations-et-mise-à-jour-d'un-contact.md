@@ -10,7 +10,7 @@ Partie donnant des exemples pour la création, modification ou consultation d'un
 
 [rechercheClientCriteresMultiples.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/client/rechercheClientCriteresMultiples.php) : exemples de recherche de client en fonction de plusieurs critères
 
-[rechercheClientEnFonctionDuType.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/client/rechercheClientEnFonctionDuType.php) : exemples de recherche en fonction du type de client **typeClient** (type 0 : client - 1 : tiers - 2 : payé par)
+[rechercheClientEnFonctionDuType.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/client/rechercheClientEnFonctionDuType.php) : exemples de recherche en fonction du type de client **typeClient** (type 0 : client - 1 : tiers - 2 : payé par - 3 : prospect - 4 prescripteur)
 
 _Remarque_: pour la recherche avec le critère **creation**, il faut préciser la table car il peut y avoir confusion. Ainsi ca peut être : **adr.creation** pour une recherche sur la table des adresses, ou **c.creation** pour une recherche sur la table des clients.
 
