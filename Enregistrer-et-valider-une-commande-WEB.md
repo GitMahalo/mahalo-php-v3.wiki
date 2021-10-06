@@ -37,7 +37,7 @@ Ce paramètre gère le mode de paiement de la commande :
 
 Remarque : pour passer une commande sur un tarif gratuit. il ne faut pas ajouter le paramètre **modePaiement**. (cf [commandeAboGratuit.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/commandeAboGratuit.php))
 
-### Le paramètre : **pns** (= premier numéro à servir) Pour un titre de type numéro à numéro
+### Le paramètre : **pns** (= premier numéro à servir) - titre de type numéro à numéro
 [commandeAboAvecPns.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/commandeAboAvecPns.php) : exemple pour forcer le premier numéro à servir (= pns) lors d'un abonnement ou d'un réabonnement. 
 
 **pns**: paramètre à ajouter sur la commande
@@ -47,8 +47,8 @@ La clé système : 'WS_FORCE_DEBUT_ABO', permet de forcer le pns pour un abonnem
 
 La clé système : 'WS_REABO_FORCE_PNS', permet de forcer le pns pour un réabonnement sur un tarif simple (ne fonctionne pas sur une formule)
 
-### Le paramètre : **dateDebutAbo** (= date du début d'abonnement) Pour un titre de type date à date
-Voir exemple : [commandeAboAvecDateDebut.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/commandeAboAvecDateDebut.php))
+### Le paramètre : **dateDebutAbo** (= date du début d'abonnement) - titre de type date à date
+Voir exemple : [commandeAboAvecDateDebut.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/commandeAboAvecDateDebut.php)
 
 Pour un abonnement simple ou une formule, le paramètre **dateDebutAbo** permet de forcer la date de début de l'abonnement.
 
