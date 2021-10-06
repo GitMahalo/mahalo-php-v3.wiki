@@ -37,7 +37,7 @@ Ce paramètre gère le mode de paiement de la commande :
 
 Remarque : pour passer une commande sur un tarif gratuit. il ne faut pas ajouter le paramètre **modePaiement**. (cf [commandeAboGratuit.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/commandeAboGratuit.php))
 
-### Le paramètre : **pns** (= premier numéro à servir)
+### Le paramètre : **pns** (= premier numéro à servir) Pour un titre de type numéro à numéro
 [commandeAboAvecPns.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/commandeAboAvecPns.php) : exemple pour forcer le premier numéro à servir (= pns) lors d'un abonnement ou d'un réabonnement. 
 
 **pns**: paramètre à ajouter sur la commande
@@ -46,6 +46,13 @@ Si la clé système 'COMMANDES_FIND_ABONNEMENTS_ECHUS' vaut True alors on ne tie
 La clé système : 'WS_FORCE_DEBUT_ABO', permet de forcer le pns pour un abonnement quand 'COMMANDES_FIND_ABONNEMENTS_ECHUS' vaut False.
 
 La clé système : 'WS_REABO_FORCE_PNS', permet de forcer le pns pour un réabonnement sur un tarif simple (ne fonctionne pas sur une formule)
+
+### Le paramètre : **dateDebutAbo** (= date du début d'abonnement) Pour un titre de type date à date
+Voir exemple : [commandeAboAvecDateDebut.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/commandeAboAvecDateDebut.php))
+
+Pour un abonnement simple ou une formule, le paramètre **dateDebutAbo** permet de forcer la date de début de l'abonnement.
+
+Remarque : dans le cas où Aboweb considère que c'est un réabonnement alors on fait un réabonnement sans tenir compte du paramètre **dateDebutAbo**.
 
 ### Le paramètre : **refCs**
 [commandeAboALDirectAvecCS.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/commande/commandeAboALDirectAvecCS.php) : exemple de commande avec des codes de sélection (= CS) 
