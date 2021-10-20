@@ -6,8 +6,7 @@
 Dans ce cas dans le Header de l'appel WS, il faut mettre : 'Accept: application/pdf' (cf [resttbs.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/resttbs.php méthode _callApiGetTypePdf_)
 
 ## Affichage des données au format json
-[getFacture.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/facture/getFacture.php) : exemple pour voir les données de la facture e
-n fonction d'une **refFacture**
+[getFacture.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/facture/getFacture.php) : exemple pour voir les données de la facture en fonction d'une **refFacture**
 
 Dans ce cas dans le Header de l'appel WS, il faut mettre : 'Accept: application/json' (cf [resttbs.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/resttbs.php méthode _callApiGet_)
 
