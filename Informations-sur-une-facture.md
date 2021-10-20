@@ -8,7 +8,7 @@ Dans ce cas dans le Header de l'appel WS, il faut mettre : 'Accept: application/
 ## Données de la facture au format json
 [getFacture.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/facture/getFacture.php) : exemple pour voir les données de la facture en fonction d'une **refFacture**
 
-Dans ce cas dans le Header de l'appel WS, il faut mettre : 'Accept: application/json' (cf [resttbs.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/resttbs.php méthode _callApiGet_)
+Dans ce cas dans le Header de l'appel WS, il faut mettre : 'Accept: application/json'
 
 ## Recherche d'une facture
 ### Numéro de commande (**noCommande**)
