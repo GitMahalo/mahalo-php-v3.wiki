@@ -40,7 +40,7 @@ Liste des MatchModes
   * exemple : 
 
 | utilisation php  | simbole corespondant | signification | exemple |
-| --- | --- |
+| --- | --- | --- | --- |
 | equals  | ===  | vérifie les valeurs qui sont identique a la valeur rechercher | [matchModeEquals.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchModeEquals.php) |
 | contains | %XXX%  | vérifie les valeur qui contienne la suite de caractère rechercher |  |
 | endsWith | %XXX  | vérifie les valeurs qui finissent comme la suite de caractère rechercher |  |
