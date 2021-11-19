@@ -27,6 +27,15 @@ Utilisation du **+equals** pour la notion de **and** pour un même filtre :
 `{\"montantTtc\": {\"value\": [0,1,2], \"matchMode\" : \"+equals\"}}` => montantTtc = 0 et 1 et 2
 
 
+Liste des MatchModes
+* equals : vérifie les valeurs qui sont identique a la valeur rechercher
+** exemple : [matchModeEquals.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchModeEquals.php)
+* contains : vérifie les valeur qui contienne la suite de caractère rechercher
+* endsWith : vérifie les valeurs qui finissent comme la suite de caractère rechercher
+* startsWith : vérifie les valeurs qui commencent comme la suite de caractère rechercher
+* range : vérifie que la valeur est soit comprise entre les bornes, soit inferieur ou égal, soit supérieur ou égal a une borne
+
+
 ## maxResults
 Ce champ est généralement obligatoire et limité à une valeur maximum de 100.
 
