@@ -39,6 +39,14 @@ Liste des MatchModes
 * range : vérifie que la valeur est soit comprise entre les bornes, soit inferieur ou égal, soit supérieur ou égal a une borne
   * exemple : 
 
+| utilisation php  | simbole corespondant | signification | exemple |
+| --- | --- |
+| equals  | ===  | vérifie les valeurs qui sont identique a la valeur rechercher | [matchModeEquals.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchModeEquals.php) |
+| contains | %XXX%  | vérifie les valeur qui contienne la suite de caractère rechercher |  |
+| endsWith | %XXX  | vérifie les valeurs qui finissent comme la suite de caractère rechercher |  |
+| startsWith| XXX%  | vérifie les valeurs qui commencent comme la suite de caractère rechercher |  |
+| range| between / <= / >=  | vérifie que la valeur est soit comprise entre les bornes, soit inferieur ou égal, soit supérieur ou égal a une borne |  |
+
 
 ## maxResults
 Ce champ est généralement obligatoire et limité à une valeur maximum de 100.
