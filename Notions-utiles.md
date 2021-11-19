@@ -29,7 +29,7 @@ Utilisation du **+equals** pour la notion de **and** pour un même filtre :
 
 Liste des MatchModes
 * equals : vérifie les valeurs qui sont identique a la valeur rechercher
-** exemple : [matchModeEquals.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchModeEquals.php)
+   * exemple : [matchModeEquals.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchModeEquals.php)
 * contains : vérifie les valeur qui contienne la suite de caractère rechercher
 * endsWith : vérifie les valeurs qui finissent comme la suite de caractère rechercher
 * startsWith : vérifie les valeurs qui commencent comme la suite de caractère rechercher
