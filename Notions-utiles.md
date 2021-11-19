@@ -33,11 +33,11 @@ Liste des MatchModes
 * contains : vérifie les valeur qui contienne la suite de caractère rechercher
   * exemple : 
 * endsWith : vérifie les valeurs qui finissent comme la suite de caractère rechercher
-  *exemple : 
+  * exemple : 
 * startsWith : vérifie les valeurs qui commencent comme la suite de caractère rechercher
-  *exemple : 
+  * exemple : 
 * range : vérifie que la valeur est soit comprise entre les bornes, soit inferieur ou égal, soit supérieur ou égal a une borne
-  *exemple : 
+  * exemple : 
 
 
 ## maxResults
