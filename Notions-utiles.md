@@ -31,7 +31,7 @@ Liste des MatchModes
 
 | utilisation php  | simbole corespondant | signification | exemple |
 | :---: | :---: | --- | --- |
-| equals  | ===  | vérifie les valeurs qui sont identique a la valeur rechercher | [matchModeEquals.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchModeEquals.php) |
+| equals  | == XXX  | vérifie les valeurs qui sont identique a la valeur rechercher | [matchModeEquals.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchModeEquals.php) |
 | contains | %XXX%  | vérifie les valeur qui contienne la suite de caractère rechercher | [matchModeContains.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchModeContains.php) |
 | endsWith | %XXX  | vérifie les valeurs qui finissent comme la suite de caractère rechercher | [matchModeEndsWith.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchEndsWith.php) |
 | startsWith| XXX%  | vérifie les valeurs qui commencent comme la suite de caractère rechercher | [matchModeStartsWith.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchModeStartsWith.php) |
