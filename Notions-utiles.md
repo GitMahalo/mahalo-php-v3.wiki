@@ -26,6 +26,7 @@ Utilisation du **+equals** pour la notion de **and** pour un même filtre :
 
 `{\"montantTtc\": {\"value\": [0,1,2], \"matchMode\" : \"+equals\"}}` => montantTtc = 0 et 1 et 2
 
+Le '+' est utilisable avant chaque matchMode, excepter le range. 
 
 Liste des MatchModes
 
