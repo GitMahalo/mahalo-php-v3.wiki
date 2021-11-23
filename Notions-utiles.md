@@ -31,10 +31,10 @@ Liste des MatchModes
 
 | utilisation php  | symbole corespondant | signification | exemple |
 | :---: | :---: | --- | --- |
-| equals  | == XXX  | vérifie les valeurs qui sont identique a la valeur rechercher | [matchModeEquals.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchModeEquals.php) |
-| contains | like %XXX%  | vérifie les valeur qui contienne la suite de caractère rechercher | [matchModeContains.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchModeContains.php) |
-| endsWith | like %XXX  | vérifie les valeurs qui finissent comme la suite de caractère rechercher | [matchModeEndsWith.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchEndsWith.php) |
-| startsWith| like XXX%  | vérifie les valeurs qui commencent comme la suite de caractère rechercher | [matchModeStartsWith.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchModeStartsWith.php) |
+| equals  | == XXX  | vérifie les valeurs qui sont identiques à la valeur recherchée | [matchModeEquals.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchModeEquals.php) |
+| contains | like %XXX%  | vérifie les valeur qui contiennent la suite de caractère recherchée | [matchModeContains.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchModeContains.php) |
+| endsWith | like %XXX  | vérifie les valeurs qui finissent comme la suite de caractère recherchée | [matchModeEndsWith.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchEndsWith.php) |
+| startsWith| like XXX%  | vérifie les valeurs qui commencent comme la suite de caractère recherchée | [matchModeStartsWith.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchModeStartsWith.php) |
 | range| between / <= / >=  | vérifie que la valeur est soit comprise entre les bornes, soit inferieur ou égal, soit supérieur ou égal a une borne | [matchModeRange.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchModeRange.php) |
 
 
