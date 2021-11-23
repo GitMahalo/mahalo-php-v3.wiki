@@ -29,7 +29,7 @@ Utilisation du **+equals** pour la notion de **and** pour un même filtre :
 
 Liste des MatchModes
 
-| utilisation php  | simbole corespondant | signification | exemple |
+| utilisation php  | symbole corespondant | signification | exemple |
 | :---: | :---: | --- | --- |
 | equals  | == XXX  | vérifie les valeurs qui sont identique a la valeur rechercher | [matchModeEquals.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchModeEquals.php) |
 | contains | like %XXX%  | vérifie les valeur qui contienne la suite de caractère rechercher | [matchModeContains.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchModeContains.php) |
