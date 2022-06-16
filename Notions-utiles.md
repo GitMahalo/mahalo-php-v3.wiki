@@ -39,6 +39,25 @@ Liste des MatchModes
 | range| between / <= / >=  | vérifie que la valeur est soit comprise entre les bornes, soit inferieur ou égal, soit supérieur ou égal a une borne | [matchModeRange.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchModeRange.php) |
 
 ### Exemples concrets de filters : 
+
+* Récupération des clients ayant l'email :
+
+Sur l'api GET client par exemple : [/editeur/{refEditeur}/client](https://api.mahalo-app.io/aboweb/swagger-ui.html#/operations/client/GETcustomerList) 
+
+filters = `{"email":{"matchMode":"equals","value":"MONEMAIL"}}`
+
+* Récupération des abonnements dont la date de fin est > à la date 2022-06-01 :
+
+Sur l'api GET abonnement par exemple : [/editeur/{refEditeur}/abonnement](https://api.mahalo-app.io/aboweb/swagger-ui.html#/operations/abonnement/GETsubscriptionList)
+
+filters = `{"abo.dateFin" : {"value":["2022-06-01",""],"matchMode":"range"}}`
+
+* Récupération des abonnements dont le supports possède un titreAbrege qui commence par S :
+
+Sur l'api GET abonnement par exemple : [/editeur/{refEditeur}/abonnement](https://api.mahalo-app.io/aboweb/swagger-ui.html#/operations/abonnement/GETsubscriptionList)
+
+filters = `{"abo.refTitre.titreAbrege" : {"value":"S","matchMode":"startsWith"}}`
+
 * Récupération des clients ayant le code de sélection identifiable par sa référence interne 1036 :
 
 Sur l'api GET client par exemple : [/editeur/{refEditeur}/client](https://api.mahalo-app.io/aboweb/swagger-ui.html#/operations/client/GETcustomerList) 
