@@ -39,7 +39,8 @@ Liste des MatchModes
 | range| between / <= / >=  | vérifie que la valeur est soit comprise entre les bornes, soit inferieur ou égal, soit supérieur ou égal a une borne | [matchModeRange.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/filtres/matchModeRange.php) |
 
 ### Exemples concrets de filters : 
-* Récupération des clients ayant le code de sélection identifiable par sa référence interne 1036 : 
+* Récupération des clients ayant le code de sélection identifiable par sa référence interne 1036 :
+
 Sur l'api client par exemple : [/editeur/{refEditeur}/client](https://api.mahalo-app.io/aboweb/swagger-ui.html#/operations/client/GETcustomerList) 
 
 filters = `{"cs.libAlpha":{"matchMode":"equals","value":"MAVALEUR"},"cs.refCs.refCs":{"matchMode":"equals","value":1036}}`
