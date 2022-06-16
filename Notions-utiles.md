@@ -42,25 +42,25 @@ Liste des MatchModes
 
 * Récupération des clients ayant l'email test@tbsblue.com:
 
-Sur l'api GET client par exemple : [/editeur/{refEditeur}/client](https://api.mahalo-app.io/aboweb/swagger-ui.html#/client/GETcustomerList) 
+Sur l'api GET client par exemple : [/editeur/{refEditeur}/client](https://api.mahalo-app.io/aboweb/swagger-ui.html#/client) 
 
 filters = `{"email":{"matchMode":"equals","value":"test@tbsblue.com"}}`
 
 * Récupération des abonnements dont la date de fin est > à la date 2022-06-01 :
 
-Sur l'api GET abonnement par exemple : [/editeur/{refEditeur}/abonnement](https://api.mahalo-app.io/aboweb/swagger-ui.html#/abonnement/GETsubscriptionList)
+Sur l'api GET abonnement par exemple : [/editeur/{refEditeur}/abonnement](https://api.mahalo-app.io/aboweb/swagger-ui.html#/abonnement)
 
 filters = `{"abo.dateFin" : {"value":["2022-06-01",""],"matchMode":"range"}}`
 
 * Récupération des abonnements dont le supports possède un titreAbrege qui commence par S :
 
-Sur l'api GET abonnement par exemple : [/editeur/{refEditeur}/abonnement](https://api.mahalo-app.io/aboweb/swagger-ui.html#/abonnement/GETsubscriptionList)
+Sur l'api GET abonnement par exemple : [/editeur/{refEditeur}/abonnement](https://api.mahalo-app.io/aboweb/swagger-ui.html#/abonnement)
 
 filters = `{"abo.refTitre.titreAbrege" : {"value":"S","matchMode":"startsWith"}}`
 
 * Récupération des clients ayant le code de sélection identifiable par sa référence interne 1036 :
 
-Sur l'api GET client par exemple : [/editeur/{refEditeur}/client](https://api.mahalo-app.io/aboweb/swagger-ui.html#/client/GETcustomerList) 
+Sur l'api GET client par exemple : [/editeur/{refEditeur}/client](https://api.mahalo-app.io/aboweb/swagger-ui.html#/client) 
 
 filters = `{"cs.libAlpha":{"matchMode":"equals","value":"MAVALEUR"},"cs.refCs.refCs":{"matchMode":"equals","value":1036}}`
 
