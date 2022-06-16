@@ -2,7 +2,7 @@
 
 
 ## Filters
-La recherche filtrée s'effectue grâce à la structure **filters**. 
+La recherche filtrée s'effectue grâce à la structure **filters**. Voir les exemples concrets un peu plus bas.
 
 Remarque, si on filtre sur plusieurs champs lors d'un appel WS, on a la notion de ‘ET’ entre les différents filtres. 
 Si on veut filtrer sur plusieurs champs avec la notion de 'OU', il faut faire différents appels WS. 
