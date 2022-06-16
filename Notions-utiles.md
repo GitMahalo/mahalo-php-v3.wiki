@@ -41,7 +41,7 @@ Liste des MatchModes
 ### Exemples concrets de filters : 
 * Récupération des clients ayant le code de sélection identifiable par sa référence interne 1036 :
 
-Sur l'api client par exemple : [/editeur/{refEditeur}/client](https://api.mahalo-app.io/aboweb/swagger-ui.html#/operations/client/GETcustomerList) 
+Sur l'api GET client par exemple : [/editeur/{refEditeur}/client](https://api.mahalo-app.io/aboweb/swagger-ui.html#/operations/client/GETcustomerList) 
 
 filters = `{"cs.libAlpha":{"matchMode":"equals","value":"MAVALEUR"},"cs.refCs.refCs":{"matchMode":"equals","value":1036}}`
 
