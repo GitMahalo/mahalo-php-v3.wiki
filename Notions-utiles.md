@@ -40,11 +40,11 @@ Liste des MatchModes
 
 ### Exemples concrets de filters : 
 
-* Récupération des clients ayant l'email :
+* Récupération des clients ayant l'email test@tbsblue.com:
 
 Sur l'api GET client par exemple : [/editeur/{refEditeur}/client](https://api.mahalo-app.io/aboweb/swagger-ui.html#/operations/client/GETcustomerList) 
 
-filters = `{"email":{"matchMode":"equals","value":"MONEMAIL"}}`
+filters = `{"email":{"matchMode":"equals","value":"test@tbsblue.com"}}`
 
 * Récupération des abonnements dont la date de fin est > à la date 2022-06-01 :
 
