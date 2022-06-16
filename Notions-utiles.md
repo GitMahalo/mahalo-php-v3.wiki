@@ -2,7 +2,7 @@
 
 
 ## Filters
-La recherche filtrée s'effectue grâce à la structure **filters**. Voir les exemples concrets un peu plus bas #Notions-utiles
+La recherche filtrée s'effectue grâce à la structure **filters**. [Voir les exemples concrets un peu plus bas.](https://github.com/GitMahalo/mahalo-php-v3/wiki/Notions-utiles#exemples-concrets-de-filters-)
 
 Remarque, si on filtre sur plusieurs champs lors d'un appel WS, on a la notion de ‘ET’ entre les différents filtres. 
 Si on veut filtrer sur plusieurs champs avec la notion de 'OU', il faut faire différents appels WS. 
