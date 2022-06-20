@@ -64,6 +64,12 @@ Sur l'api GET client par exemple : [/editeur/{refEditeur}/client](https://api.ma
 
 filters = `{"cs.libAlpha":{"matchMode":"equals","value":"MAVALEUR"},"cs.refCs.refCs":{"matchMode":"equals","value":1036}}`
 
+* **Récupération des clients ayant pour societe :**
+
+Sur l'api GET client par exemple : [/editeur/{refEditeur}/client](https://api.mahalo-app.io/aboweb/swagger-ui.html#/client) 
+
+filters = `{"codeSociete.codeClient":{"matchMode":"equals","value":551695}}`
+
 ## maxResults
 Ce champ est généralement obligatoire et limité à une valeur maximum de 100.
 
