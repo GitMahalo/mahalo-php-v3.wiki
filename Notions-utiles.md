@@ -70,6 +70,16 @@ Sur l'api GET client par exemple : [/editeur/{refEditeur}/client](https://api.ma
 
 filters = `{"codeSociete.codeClient":{"matchMode":"equals","value":551695}}`
 
+* **Récupération des factures ayant pour solde :**
+
+Sur l'api GET facture par exemple : [/editeur/{refEditeur}/facture](https://api.mahalo-app.io/aboweb/swagger-ui.html#/facture) 
+
+** Solde différent de 0
+filters = `{"solde":{"value":0.0,"matchMode":"!equals"}}`
+
+** Solde >= à 0.1
+filters = `{"solde":{"value":[0.1,null],"matchMode":"range"}}`
+
 ## maxResults
 Ce champ est généralement obligatoire et limité à une valeur maximum de 100.
 
