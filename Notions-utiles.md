@@ -90,3 +90,36 @@ Ces 2 champs sont à utiliser ensemble.
 **sortOrder**: Ce champ prend 1 ou -1, pour trier respectivement par valeur croissante ou décroissante.
 
 **sortField**: Ce champ permet de filtrer sur la colonne désignée.
+
+## filtre sur etat abonnement
+* Deux solutions : 
+# Via les filtres prédéfinis : 
+![image](https://github.com/user-attachments/assets/0cfbeee0-6c80-4ba8-9554-26a66a95ef2b)
+
+# Via les filtres sur l'état (fonctionnent uniquement si le codeClient est aussi présent dans les filtres sinon le filtre sur etat sera ignoré) : 
+<html><body>
+<!--StartFragment--><ul><li><div class="code panel" style="border-width: 1px;"><div class="codeContent panelContent">
+<pre class="code-java">{<span class="code-quote">"etatabo.etat"</span> : {<span class="code-quote">"value"</span>:[<span class="code-quote">"01"</span>,<span class="code-quote">"02"</span>,<span class="code-quote">"03"</span>],<span class="code-quote">"matchMode"</span>:<span class="code-quote">"in"</span>}}
+{<span class="code-quote">"etatabo.etat"</span> : {<span class="code-quote">"value"</span>:<span class="code-quote">"01"</span>,<span class="code-quote">"matchMode"</span>:<span class="code-quote">"equals"</span>}}
+et mais moins pratique avec les valeurs d'origines de la vue :
+{<span class="code-quote">"etatabo.etat"</span> : {<span class="code-quote">"value"</span>:[<span class="code-quote">"EN_COURS"</span>,<span class="code-quote">"SUSPENDUS"</span>,<span class="code-quote">"ECHUS"</span>],<span class="code-quote">"matchMode"</span>:<span class="code-quote">"in"</span>}}
+{<span class="code-quote">"etatabo.etat"</span> : {<span class="code-quote">"value"</span>:<span class="code-quote">"EN_COURS"</span>,<span class="code-quote">"matchMode"</span>:<span class="code-quote">"equals"</span>}}
+</pre>
+</div></div></li>
+</ul>
+
+
+<p>Les valeurs possibles :</p>
+<div class="table-wrap">
+AUCUN_ABO | 00
+-- | --
+EN_COURS | 01
+SUSPENDUS | 02
+ECHUS | 03
+A_VENIR | 04
+EN_GC | 05
+SUSP_TEMP | 06
+DOUBLONS | 07
+</div><!--EndFragment-->
+</body>
+</html>
