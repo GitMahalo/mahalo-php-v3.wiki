@@ -107,9 +107,9 @@ et mais moins pratique avec les valeurs d'origines de la vue :
 </pre>
 </div></div></li>
 </ul>
+</body></html>
 
-
-<p>Les valeurs possibles :</p>
+**Les valeurs possibles :**
 * AUCUN_ABO => 00
 * EN_COURS => 01
 * SUSPENDUS => 02
