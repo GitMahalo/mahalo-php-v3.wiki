@@ -110,11 +110,11 @@ et mais moins pratique avec les valeurs d'origines de la vue :
 
 
 <p>Les valeurs possibles :</p>
-AUCUN_ABO => 00
-EN_COURS => 01
-SUSPENDUS => 02
-ECHUS => 03
-A_VENIR => 04
-EN_GC => 05
-SUSP_TEMP => 06
-DOUBLONS => 07
+* AUCUN_ABO => 00
+* EN_COURS => 01
+* SUSPENDUS => 02
+* ECHUS => 03
+* A_VENIR => 04
+* EN_GC => 05
+* SUSP_TEMP => 06
+* DOUBLONS => 07
