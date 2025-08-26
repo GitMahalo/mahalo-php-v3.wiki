@@ -80,6 +80,9 @@ filters = `{"solde":{"value":0.0,"matchMode":"!equals"}}`
 ** Solde >= à 0.1
 filters = `{"solde":{"value":[0.1,null],"matchMode":"range"}}`
 
+** Recherche par numero de commande
+extraParams = `{"noCommande" : "694"}`
+
 ## maxResults
 Ce champ est généralement obligatoire et limité à une valeur maximum de 100.
 
