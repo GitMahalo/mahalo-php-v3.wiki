@@ -6,9 +6,7 @@ En preprod : l'url d'appel du token d'authentification est : https://portal-prep
 En prod : l'url d'appel du token d'authentification est : https://portal.mahalo-app.io/oauth/token
 
 ## Paramètres d'entrée
-**username** : votre login (par exemple : admin.webservices@XXXX.com)
-
-**password** : votre mot de passe
+**bearerToken** : Votre bearer token, il est permanent et vous est communiqué par Opper sur demande auprès de notre support
 
 Il faut aussi ajouter obligatoirement dans le Header : _'Authorization: Basic YWJvd2ViOg=='_
 
