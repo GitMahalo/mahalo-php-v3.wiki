@@ -11,4 +11,4 @@ Il faut aussi ajouter obligatoirement dans le Header : _'Authorization: Basic YW
 
 ## Exemple d'appel
 Cf le fichier [resttbs.php](https://github.com/GitMahalo/mahalo-php-v3/blob/master/resttbs.php) la méthode **getToken**
--> Cette méthode est désormais deprecated, vous pouvez la remplacer directement par votre bearer token permanant.
+-> Cette méthode est désormais deprecated, vous pouvez la remplacer directement par votre bearer token permanent.
