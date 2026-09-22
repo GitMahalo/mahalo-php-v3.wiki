@@ -1,7 +1,7 @@
 # Récupération du Token d'authentification
 
 ## Information
-Il n'est désormais plus nécessaire de récupérer le token d'authentification via la méthode **getToken**
+Il n'est désormais plus nécessaire de récupérer le token d'authentification via la méthode **getToken**.
 Le bearer Token permanent de votre environnement vous est communiqué par Opper sur demande auprès de notre support
 
 ## Paramètres d'entrée
